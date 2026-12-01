@@ -27,7 +27,7 @@ repositories{
 
 ext{
     //the build number that this plugin is made for
-    mindustryVersion = 'v158.1'
+    mindustryVersion = 'v160.8'
 }
 
 //java 8 backwards compatibility flag
